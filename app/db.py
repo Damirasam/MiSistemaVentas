@@ -3,7 +3,7 @@ import psycopg
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql://postgres:postgres123@localhost:5432/fran_db"
+    "postgresql://postgres:Doraemon21@localhost:5432/fran_db"
 )
 
 def get_connection():
